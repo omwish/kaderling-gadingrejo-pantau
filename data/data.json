@@ -20,7 +20,6 @@
       "nama_kegiatan": "Pertemuan rutin Kaderling",
       "lokasi": "Kelurahan Pekuncen, Panggungrejo",
       "uraian": "Undangan dari pak Bambang Tim 12. Pemilihan ketua Koordinator Kecamatan dan pak Yulio Wicaksono terpilih sebagai Korcam nya.",
-      "jumlah_peserta": 1,
       "id": "6432d7b2-ae6d-42dd-bc16-6d746e969d0c",
       "dibuatPada": "2026-12-06T12:23:36",
       "fotos": [
@@ -55,7 +54,7 @@
           "ukuran": 141218
         }
       ],
-      "diubahPada": "2026-12-07T07:05:02"
+      "diubahPada": "2026-12-09T19:36:58"
     },
     {
       "kelurahan": "Karangketug",
@@ -63,7 +62,6 @@
       "nama_kegiatan": "Kegiatan Bank Sampah",
       "lokasi": "Bank Sampah Kraton Indah",
       "uraian": "Penerimaan sampah dan pemakaian perdana aplikasi pembukuan Buku Bantu BankSampah. Sudah tidak menggunakan buku bantu manual lagi. Pembelajaran kepada bu Sumarni Gadingrejo",
-      "jumlah_peserta": 6,
       "id": "7be13848-7d0a-4b92-9e8b-7d9b8692e273",
       "dibuatPada": "2026-12-06T12:33:29",
       "fotos": [
@@ -104,7 +102,7 @@
           "ukuran": 185348
         }
       ],
-      "diubahPada": "2026-12-06T20:51:53"
+      "diubahPada": "2026-12-09T19:37:04"
     },
     {
       "kelurahan": "Karangketug",
@@ -156,12 +154,11 @@
       "diubahPada": "2026-12-06T20:51:44"
     },
     {
-      "kelurahan": "Karangketug",
+      "kelurahan": "Krapyakrejo",
       "tanggal": "2026-11-01",
       "nama_kegiatan": "Kerja Bakti Lingkungan",
       "lokasi": "Perumahan Graha Indah,Krapyakrejo, Kec. Gadingrejo",
       "uraian": "Kerja bakti bersama Kaderling,Gadingrejo, Tim 12, Tim Bank Sampah Kraton Indah dan warga Perumahan Graha Indah dalam rangka persiapan perumahan ditetapkan sebagai titik pantau Adipura 2026.",
-      "jumlah_peserta": 2,
       "id": "6563c080-af8c-496f-bfce-5d7e43e0099b",
       "dibuatPada": "2026-12-07T07:28:42",
       "fotos": [
@@ -226,7 +223,7 @@
           "ukuran": 300103
         }
       ],
-      "diubahPada": "2026-12-08T16:50:34"
+      "diubahPada": "2026-12-09T19:36:40"
     }
   ]
 }
