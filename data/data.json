@@ -1,0 +1,232 @@
+{
+  "aplikasi": "KADERLING KECAMATAN GADINGREJO",
+  "versi": "Mode Pantau 1.0",
+  "kecamatan": "Gadingrejo",
+  "kota": "Pasuruan",
+  "kelurahan": [
+    "Karangketug",
+    "Gadingrejo",
+    "Randusari",
+    "Petahunan",
+    "Sebani",
+    "Gentong",
+    "Krapyakrejo",
+    "Bukir"
+  ],
+  "kegiatan": [
+    {
+      "kelurahan": "Karangketug",
+      "tanggal": "2026-12-06",
+      "nama_kegiatan": "Pertemuan rutin Kaderling",
+      "lokasi": "Kelurahan Pekuncen, Panggungrejo",
+      "uraian": "Undangan dari pak Bambang Tim 12. Pemilihan ketua Koordinator Kecamatan dan pak Yulio Wicaksono terpilih sebagai Korcam nya.",
+      "jumlah_peserta": 1,
+      "id": "6432d7b2-ae6d-42dd-bc16-6d746e969d0c",
+      "dibuatPada": "2026-12-06T12:23:36",
+      "fotos": [
+        {
+          "filename": "cd6e1085-8399-4cfd-a3cd-775cb2d18180.jpg",
+          "url": "foto/cd6e1085-8399-4cfd-a3cd-775cb2d18180.jpg",
+          "namaAsli": "photo_5_2026-12-06_12-38-50.jpg",
+          "ukuran": 217254
+        },
+        {
+          "filename": "c5a6ba44-284b-4822-aaef-d4521a8f4167.jpg",
+          "url": "foto/c5a6ba44-284b-4822-aaef-d4521a8f4167.jpg",
+          "namaAsli": "photo_4_2026-12-06_12-38-50.jpg",
+          "ukuran": 228722
+        },
+        {
+          "filename": "0f037a9f-ce61-463d-bfe3-76ea377935fa.jpg",
+          "url": "foto/0f037a9f-ce61-463d-bfe3-76ea377935fa.jpg",
+          "namaAsli": "photo_2_2026-12-06_12-38-50.jpg",
+          "ukuran": 156193
+        },
+        {
+          "filename": "992f56b9-8725-46bd-a7d1-8594d4e40739.jpg",
+          "url": "foto/992f56b9-8725-46bd-a7d1-8594d4e40739.jpg",
+          "namaAsli": "photo_1_2026-12-06_12-38-50.jpg",
+          "ukuran": 196750
+        },
+        {
+          "filename": "75d4b027-eabc-4a87-9334-35b6148b52fb.jpg",
+          "url": "foto/75d4b027-eabc-4a87-9334-35b6148b52fb.jpg",
+          "namaAsli": "photo_2026-12-06_15-53-25.jpg",
+          "ukuran": 141218
+        }
+      ],
+      "diubahPada": "2026-12-07T07:05:02"
+    },
+    {
+      "kelurahan": "Karangketug",
+      "tanggal": "2026-11-29",
+      "nama_kegiatan": "Kegiatan Bank Sampah",
+      "lokasi": "Bank Sampah Kraton Indah",
+      "uraian": "Penerimaan sampah dan pemakaian perdana aplikasi pembukuan Buku Bantu BankSampah. Sudah tidak menggunakan buku bantu manual lagi. Pembelajaran kepada bu Sumarni Gadingrejo",
+      "jumlah_peserta": 6,
+      "id": "7be13848-7d0a-4b92-9e8b-7d9b8692e273",
+      "dibuatPada": "2026-12-06T12:33:29",
+      "fotos": [
+        {
+          "filename": "3441f07f-714b-43ba-a768-af7319b9f13f.jpg",
+          "url": "foto/3441f07f-714b-43ba-a768-af7319b9f13f.jpg",
+          "namaAsli": "photo_6_2026-12-06_12-30-01.jpg",
+          "ukuran": 203348
+        },
+        {
+          "filename": "f262b8ff-e269-4f1f-8a83-7cea07ba0b3d.jpg",
+          "url": "foto/f262b8ff-e269-4f1f-8a83-7cea07ba0b3d.jpg",
+          "namaAsli": "photo_5_2026-12-06_12-30-01.jpg",
+          "ukuran": 197659
+        },
+        {
+          "filename": "929665b2-71bf-4ec4-9f21-4064c7db5da2.jpg",
+          "url": "foto/929665b2-71bf-4ec4-9f21-4064c7db5da2.jpg",
+          "namaAsli": "photo_4_2026-12-06_12-30-01.jpg",
+          "ukuran": 233319
+        },
+        {
+          "filename": "10147468-d268-4b83-a772-127298eaab50.jpg",
+          "url": "foto/10147468-d268-4b83-a772-127298eaab50.jpg",
+          "namaAsli": "photo_3_2026-12-06_12-30-01.jpg",
+          "ukuran": 275375
+        },
+        {
+          "filename": "9f01b44a-9275-45cc-9f2b-206c02e9d845.jpg",
+          "url": "foto/9f01b44a-9275-45cc-9f2b-206c02e9d845.jpg",
+          "namaAsli": "photo_2_2026-12-06_12-30-01.jpg",
+          "ukuran": 230666
+        },
+        {
+          "filename": "3329cafc-0505-4eb6-b009-c412cfcac019.jpg",
+          "url": "foto/3329cafc-0505-4eb6-b009-c412cfcac019.jpg",
+          "namaAsli": "photo_1_2026-12-06_12-30-01.jpg",
+          "ukuran": 185348
+        }
+      ],
+      "diubahPada": "2026-12-06T20:51:53"
+    },
+    {
+      "kelurahan": "Karangketug",
+      "tanggal": "2026-11-04",
+      "nama_kegiatan": "Titik Pantau Adipura 2026",
+      "lokasi": "Bank Sampah Kraton Indah",
+      "uraian": "Kedatangan Tim Verifikasi Adipura 2026 dari Kementrian Lingkungan Hidup ke Bank Sampah bersama dengan DLHKP,Tim 12,BSI,staff Kelurahan Karangketug, ketua RW 04, ketua2 RT dan para Kaderling Karangketug",
+      "jumlah_peserta": 8,
+      "id": "d9b7274f-482c-4ae9-8b59-817c811bdb86",
+      "dibuatPada": "2026-12-06T17:19:51",
+      "fotos": [
+        {
+          "filename": "9288bdc0-0f10-4a94-a33f-a19b7ad4cd61.jpg",
+          "url": "foto/9288bdc0-0f10-4a94-a33f-a19b7ad4cd61.jpg",
+          "namaAsli": "photo_1_2026-12-06_17-13-23.jpg",
+          "ukuran": 273114
+        },
+        {
+          "filename": "5020f724-fe36-4ff6-86ef-2e56f8048218.jpg",
+          "url": "foto/5020f724-fe36-4ff6-86ef-2e56f8048218.jpg",
+          "namaAsli": "photo_5_2026-12-06_17-13-23.jpg",
+          "ukuran": 289926
+        },
+        {
+          "filename": "ee0ffc59-2b34-4f38-9514-d4e0296ccacc.jpg",
+          "url": "foto/ee0ffc59-2b34-4f38-9514-d4e0296ccacc.jpg",
+          "namaAsli": "photo_4_2026-12-06_17-13-23.jpg",
+          "ukuran": 357119
+        },
+        {
+          "filename": "ca522d74-d352-42a2-8d1b-edd1751d4299.jpg",
+          "url": "foto/ca522d74-d352-42a2-8d1b-edd1751d4299.jpg",
+          "namaAsli": "photo_3_2026-12-06_17-13-23.jpg",
+          "ukuran": 162941
+        },
+        {
+          "filename": "57fd3237-dce5-4a77-a9a5-92dca8a66f70.jpg",
+          "url": "foto/57fd3237-dce5-4a77-a9a5-92dca8a66f70.jpg",
+          "namaAsli": "photo_2_2026-12-06_17-13-23.jpg",
+          "ukuran": 309011
+        },
+        {
+          "filename": "2b134c41-098f-4637-a7aa-f15c782c9916.jpg",
+          "url": "foto/2b134c41-098f-4637-a7aa-f15c782c9916.jpg",
+          "namaAsli": "photo_6_2026-12-06_17-13-23.jpg",
+          "ukuran": 84073
+        }
+      ],
+      "diubahPada": "2026-12-06T20:51:44"
+    },
+    {
+      "kelurahan": "Karangketug",
+      "tanggal": "2026-11-01",
+      "nama_kegiatan": "Kerja Bakti Lingkungan",
+      "lokasi": "Perumahan Graha Indah,Krapyakrejo, Kec. Gadingrejo",
+      "uraian": "Kerja bakti bersama Kaderling,Gadingrejo, Tim 12, Tim Bank Sampah Kraton Indah dan warga Perumahan Graha Indah dalam rangka persiapan perumahan ditetapkan sebagai titik pantau Adipura 2026.",
+      "jumlah_peserta": 2,
+      "id": "6563c080-af8c-496f-bfce-5d7e43e0099b",
+      "dibuatPada": "2026-12-07T07:28:42",
+      "fotos": [
+        {
+          "filename": "6f509056-70e7-44ed-8aea-c539323072ac.jpg",
+          "url": "foto/6f509056-70e7-44ed-8aea-c539323072ac.jpg",
+          "namaAsli": "photo_1_2026-12-07_07-20-42.jpg",
+          "ukuran": 245274
+        },
+        {
+          "filename": "138f8c79-7602-40c0-b671-b79fd386403d.jpg",
+          "url": "foto/138f8c79-7602-40c0-b671-b79fd386403d.jpg",
+          "namaAsli": "photo_6_2026-12-07_07-20-42.jpg",
+          "ukuran": 327688
+        },
+        {
+          "filename": "a6a8e87b-4cfc-40f2-8a02-64e73e5c5ef7.jpg",
+          "url": "foto/a6a8e87b-4cfc-40f2-8a02-64e73e5c5ef7.jpg",
+          "namaAsli": "photo_5_2026-12-07_07-20-42.jpg",
+          "ukuran": 280209
+        },
+        {
+          "filename": "e4e8b222-1030-478c-8c1a-f0ccb6d641b8.jpg",
+          "url": "foto/e4e8b222-1030-478c-8c1a-f0ccb6d641b8.jpg",
+          "namaAsli": "photo_4_2026-12-07_07-20-42.jpg",
+          "ukuran": 222655
+        },
+        {
+          "filename": "70facd5b-cb76-477c-9647-e8fe045bebd4.jpg",
+          "url": "foto/70facd5b-cb76-477c-9647-e8fe045bebd4.jpg",
+          "namaAsli": "photo_3_2026-12-07_07-20-42.jpg",
+          "ukuran": 223961
+        },
+        {
+          "filename": "5156976c-f1a9-4de0-ab0e-9cb1f63b01aa.jpg",
+          "url": "foto/5156976c-f1a9-4de0-ab0e-9cb1f63b01aa.jpg",
+          "namaAsli": "photo_2_2026-12-07_07-20-42.jpg",
+          "ukuran": 212861
+        },
+        {
+          "filename": "d7f9f7f9-c38d-4f06-8e73-2bb2f6791dd4.jpg",
+          "url": "foto/d7f9f7f9-c38d-4f06-8e73-2bb2f6791dd4.jpg",
+          "namaAsli": "photo_10_2026-12-07_07-20-42.jpg",
+          "ukuran": 301108
+        },
+        {
+          "filename": "5828ee78-13d4-4783-8fe9-178572105652.jpg",
+          "url": "foto/5828ee78-13d4-4783-8fe9-178572105652.jpg",
+          "namaAsli": "photo_9_2026-12-07_07-20-42.jpg",
+          "ukuran": 175356
+        },
+        {
+          "filename": "feee19fd-8a9a-423b-a646-e74df0364d18.jpg",
+          "url": "foto/feee19fd-8a9a-423b-a646-e74df0364d18.jpg",
+          "namaAsli": "photo_8_2026-12-07_07-20-42.jpg",
+          "ukuran": 204634
+        },
+        {
+          "filename": "07b79d77-5765-4e34-8822-c5b3a30ebc7e.jpg",
+          "url": "foto/07b79d77-5765-4e34-8822-c5b3a30ebc7e.jpg",
+          "namaAsli": "photo_7_2026-12-07_07-20-42.jpg",
+          "ukuran": 300103
+        }
+      ],
+      "diubahPada": "2026-12-08T16:50:34"
+    }
+  ]
+}
