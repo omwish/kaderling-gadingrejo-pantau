@@ -224,6 +224,77 @@
         }
       ],
       "diubahPada": "2026-12-09T19:36:40"
+    },
+    {
+      "kelurahan": "Karangketug",
+      "tanggal": "2026-12-10",
+      "nama_kegiatan": "Kegiatan Bank Sampah",
+      "lokasi": "Bank Sampah Kraton Indah",
+      "uraian": "Kedatangan tamu dan dari DLHKP untuk pembuatan video tentang kegiatan bank sampah. Mulai dari nasabah menyetorkan sampah, penimbangan dan pencatatan melalui aplikasi buku bantu versi digital. Sekaligus pembelajaran bank sampah kepada pengurus bank sampah lain.",
+      "id": "9a59cc19-6c07-4c22-9526-3914398686e6",
+      "fotos": [
+        {
+          "filename": "e600df3f-e73a-4e24-b956-45bf10bc57ca.jpg",
+          "url": "foto/e600df3f-e73a-4e24-b956-45bf10bc57ca.jpg",
+          "namaAsli": "photo_10_2026-12-10_17-14-09.jpg",
+          "ukuran": 183545
+        },
+        {
+          "filename": "86b2a94b-9f51-4bbd-a8d9-67d6a3b1ff2a.jpg",
+          "url": "foto/86b2a94b-9f51-4bbd-a8d9-67d6a3b1ff2a.jpg",
+          "namaAsli": "photo_9_2026-12-10_17-14-09.jpg",
+          "ukuran": 190223
+        },
+        {
+          "filename": "d93dc3b9-29c1-482b-b526-7111a15bef02.jpg",
+          "url": "foto/d93dc3b9-29c1-482b-b526-7111a15bef02.jpg",
+          "namaAsli": "photo_8_2026-12-10_17-14-09.jpg",
+          "ukuran": 213072
+        },
+        {
+          "filename": "1f48d07d-eabe-44cd-8dc2-af6f8d1c71f0.jpg",
+          "url": "foto/1f48d07d-eabe-44cd-8dc2-af6f8d1c71f0.jpg",
+          "namaAsli": "photo_7_2026-12-10_17-14-09.jpg",
+          "ukuran": 254685
+        },
+        {
+          "filename": "106930d8-ddf3-4913-8a52-3adad7c7b12e.jpg",
+          "url": "foto/106930d8-ddf3-4913-8a52-3adad7c7b12e.jpg",
+          "namaAsli": "photo_6_2026-12-10_17-14-09.jpg",
+          "ukuran": 349335
+        },
+        {
+          "filename": "35b565c2-7b19-4615-aa36-0eee557b446e.jpg",
+          "url": "foto/35b565c2-7b19-4615-aa36-0eee557b446e.jpg",
+          "namaAsli": "photo_5_2026-12-10_17-14-09.jpg",
+          "ukuran": 243991
+        },
+        {
+          "filename": "0e0b4276-8e4b-4d92-939d-f3f3b8df9744.jpg",
+          "url": "foto/0e0b4276-8e4b-4d92-939d-f3f3b8df9744.jpg",
+          "namaAsli": "photo_4_2026-12-10_17-14-09.jpg",
+          "ukuran": 343089
+        },
+        {
+          "filename": "7c4a5217-199f-4a7f-80b4-7891637847ba.jpg",
+          "url": "foto/7c4a5217-199f-4a7f-80b4-7891637847ba.jpg",
+          "namaAsli": "photo_3_2026-12-10_17-14-09.jpg",
+          "ukuran": 347304
+        },
+        {
+          "filename": "0284b90f-6915-4eaf-9452-6da904cc2686.jpg",
+          "url": "foto/0284b90f-6915-4eaf-9452-6da904cc2686.jpg",
+          "namaAsli": "photo_2_2026-12-10_17-14-09.jpg",
+          "ukuran": 374394
+        },
+        {
+          "filename": "db6548c5-bdbe-4218-9ef9-420703c53690.jpg",
+          "url": "foto/db6548c5-bdbe-4218-9ef9-420703c53690.jpg",
+          "namaAsli": "photo_1_2026-12-10_17-14-09.jpg",
+          "ukuran": 246200
+        }
+      ],
+      "dibuatPada": "2026-12-10T17:25:57"
     }
   ]
 }
