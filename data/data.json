@@ -232,13 +232,8 @@
       "lokasi": "Bank Sampah Kraton Indah",
       "uraian": "Kedatangan tamu dan dari DLHKP untuk pembuatan video tentang kegiatan bank sampah. Mulai dari nasabah menyetorkan sampah, penimbangan dan pencatatan melalui aplikasi buku bantu versi digital. Sekaligus pembelajaran bank sampah kepada pengurus bank sampah lain.",
       "id": "9a59cc19-6c07-4c22-9526-3914398686e6",
+      "dibuatPada": "2026-12-10T17:25:57",
       "fotos": [
-        {
-          "filename": "e600df3f-e73a-4e24-b956-45bf10bc57ca.jpg",
-          "url": "foto/e600df3f-e73a-4e24-b956-45bf10bc57ca.jpg",
-          "namaAsli": "photo_10_2026-12-10_17-14-09.jpg",
-          "ukuran": 183545
-        },
         {
           "filename": "86b2a94b-9f51-4bbd-a8d9-67d6a3b1ff2a.jpg",
           "url": "foto/86b2a94b-9f51-4bbd-a8d9-67d6a3b1ff2a.jpg",
@@ -292,9 +287,15 @@
           "url": "foto/db6548c5-bdbe-4218-9ef9-420703c53690.jpg",
           "namaAsli": "photo_1_2026-12-10_17-14-09.jpg",
           "ukuran": 246200
+        },
+        {
+          "filename": "7de96b89-dbae-4034-a91b-2e9172af0b7f.jpg",
+          "url": "foto/7de96b89-dbae-4034-a91b-2e9172af0b7f.jpg",
+          "namaAsli": "photo_2026-12-10_17-31-54.jpg",
+          "ukuran": 173032
         }
       ],
-      "dibuatPada": "2026-12-10T17:25:57"
+      "diubahPada": "2026-12-10T17:32:30"
     }
   ]
 }
