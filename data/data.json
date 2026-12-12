@@ -296,6 +296,77 @@
         }
       ],
       "diubahPada": "2026-12-10T17:35:01"
+    },
+    {
+      "kelurahan": "Krapyakrejo",
+      "tanggal": "2026-12-12",
+      "nama_kegiatan": "Evaluasi Kaderling Kec. Gadingrejo 2026",
+      "lokasi": "Krapyak RT 01 RW 06",
+      "uraian": "Rapat evaluasi kegiatan kaderling se kecamatan Gadingrejo di akhir tahun 2026. Bertempat di Lingkungan RT 1 RW 6 Kelurahan Krapyakrejo. Acara evaluasi kegiatan dan pemilihan Korcam masa bakti 2027.",
+      "id": "23ba68bc-a090-47e9-bcbc-22d993157454",
+      "fotos": [
+        {
+          "filename": "03fb8942-ae81-4060-a107-24a26810af3a.jpg",
+          "url": "foto/03fb8942-ae81-4060-a107-24a26810af3a.jpg",
+          "namaAsli": "photo_10_2026-12-13_05-59-35.jpg",
+          "ukuran": 317844
+        },
+        {
+          "filename": "876e2318-2eea-427b-8daa-842e9d05d01c.jpg",
+          "url": "foto/876e2318-2eea-427b-8daa-842e9d05d01c.jpg",
+          "namaAsli": "photo_9_2026-12-13_05-59-35.jpg",
+          "ukuran": 258413
+        },
+        {
+          "filename": "47a59080-9209-4a78-ade1-b3641f1513ed.jpg",
+          "url": "foto/47a59080-9209-4a78-ade1-b3641f1513ed.jpg",
+          "namaAsli": "photo_8_2026-12-13_05-59-35.jpg",
+          "ukuran": 234339
+        },
+        {
+          "filename": "dcbaa008-b7a5-4b5d-a46b-e3b3388f55f0.jpg",
+          "url": "foto/dcbaa008-b7a5-4b5d-a46b-e3b3388f55f0.jpg",
+          "namaAsli": "photo_7_2026-12-13_05-59-35.jpg",
+          "ukuran": 271941
+        },
+        {
+          "filename": "4e3a6cfe-4926-4094-9eaf-006a44063f04.jpg",
+          "url": "foto/4e3a6cfe-4926-4094-9eaf-006a44063f04.jpg",
+          "namaAsli": "photo_6_2026-12-13_05-59-35.jpg",
+          "ukuran": 219702
+        },
+        {
+          "filename": "3bd02c21-c69c-42c4-88d0-97ecc8c6f602.jpg",
+          "url": "foto/3bd02c21-c69c-42c4-88d0-97ecc8c6f602.jpg",
+          "namaAsli": "photo_5_2026-12-13_05-59-35.jpg",
+          "ukuran": 234016
+        },
+        {
+          "filename": "c78b12e8-b5e8-4de3-9b28-3eedc5b3396b.jpg",
+          "url": "foto/c78b12e8-b5e8-4de3-9b28-3eedc5b3396b.jpg",
+          "namaAsli": "photo_4_2026-12-13_05-59-35.jpg",
+          "ukuran": 255618
+        },
+        {
+          "filename": "eaf77d71-f32b-4eaa-b71f-d88af5dae722.jpg",
+          "url": "foto/eaf77d71-f32b-4eaa-b71f-d88af5dae722.jpg",
+          "namaAsli": "photo_3_2026-12-13_05-59-35.jpg",
+          "ukuran": 289612
+        },
+        {
+          "filename": "e9fe2e7f-4b45-40b2-b00f-39f731d665be.jpg",
+          "url": "foto/e9fe2e7f-4b45-40b2-b00f-39f731d665be.jpg",
+          "namaAsli": "photo_2_2026-12-13_05-59-35.jpg",
+          "ukuran": 364726
+        },
+        {
+          "filename": "981a93cc-eacc-4e49-8ae5-57490affd1bf.jpg",
+          "url": "foto/981a93cc-eacc-4e49-8ae5-57490affd1bf.jpg",
+          "namaAsli": "photo_1_2026-12-13_05-59-35.jpg",
+          "ukuran": 221856
+        }
+      ],
+      "dibuatPada": "2026-12-13T06:04:14"
     }
   ]
 }
