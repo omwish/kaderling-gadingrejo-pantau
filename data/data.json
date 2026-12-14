@@ -302,8 +302,9 @@
       "tanggal": "2026-12-12",
       "nama_kegiatan": "Evaluasi Kaderling Kec. Gadingrejo 2026",
       "lokasi": "Krapyak RT 01 RW 06",
-      "uraian": "Rapat evaluasi kegiatan kaderling se kecamatan Gadingrejo di akhir tahun 2026. Bertempat di Lingkungan RT 1 RW 6 Kelurahan Krapyakrejo. Acara evaluasi kegiatan dan pemilihan Korcam masa bakti 2027.",
+      "uraian": "Rapat evaluasi kegiatan kaderling se kecamatan Gadingrejo di akhir tahun 2026. Bertempat di Lingkungan RT 1 RW 6 Kelurahan Krapyakrejo. Acara evaluasi kegiatan dan pemilihan Korcam masa bakti 2027.\nPenentuan jadwal kerja bakti bulanan tahun 2027:\n   Januari        : Kel. Karangketug\n   Pebruari     : Kel. Gadingrejo\n   Maret          : Kel. Sebani\n   April            : Kel. Bukir\n   Mei              : Kel. Gentong\n   Juni             : Kel. Petahunan\n   Juli              : Kel. Randusari\n   Agustus       : Kel. Krapyakrejo\n   September  : Kecamatan Gadingrejo",
       "id": "23ba68bc-a090-47e9-bcbc-22d993157454",
+      "dibuatPada": "2026-12-13T06:04:14",
       "fotos": [
         {
           "filename": "03fb8942-ae81-4060-a107-24a26810af3a.jpg",
@@ -366,7 +367,7 @@
           "ukuran": 221856
         }
       ],
-      "dibuatPada": "2026-12-13T06:04:14"
+      "diubahPada": "2026-12-15T05:56:12"
     }
   ]
 }
