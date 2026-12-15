@@ -367,7 +367,66 @@
           "ukuran": 221856
         }
       ],
-      "diubahPada": "2026-12-15T05:56:12"
+      "diubahPada": "2026-12-15T06:00:17"
+    },
+    {
+      "kelurahan": "Karangketug",
+      "tanggal": "2026-12-15",
+      "nama_kegiatan": "Rapat Forum Pengurus Kaderling dan Korcam",
+      "lokasi": "Ruang rapat DLHKP",
+      "uraian": "Dalam rangka penyusunan SK Kaderling tahun 2027 dan sinkronisasi evaluasi kader lingkungan tahun 2026.",
+      "id": "8eb2b65d-b471-41a8-89b3-8fc6642575e2",
+      "fotos": [
+        {
+          "filename": "2b2fb149-87bf-466a-8d0b-fc721a0d49ff.jpg",
+          "url": "foto/2b2fb149-87bf-466a-8d0b-fc721a0d49ff.jpg",
+          "namaAsli": "photo_6_2026-12-15_21-09-55.jpg",
+          "ukuran": 186865
+        },
+        {
+          "filename": "4cbd65b6-a472-4247-ae80-701fc881aa23.jpg",
+          "url": "foto/4cbd65b6-a472-4247-ae80-701fc881aa23.jpg",
+          "namaAsli": "photo_7_2026-12-15_21-09-55.jpg",
+          "ukuran": 174515
+        },
+        {
+          "filename": "d9be5220-8664-4a0e-afb0-645ac4f5eb5b.jpg",
+          "url": "foto/d9be5220-8664-4a0e-afb0-645ac4f5eb5b.jpg",
+          "namaAsli": "photo_8_2026-12-15_21-09-55.jpg",
+          "ukuran": 221376
+        },
+        {
+          "filename": "c9b282aa-1196-43c4-b232-49b23263dd96.jpg",
+          "url": "foto/c9b282aa-1196-43c4-b232-49b23263dd96.jpg",
+          "namaAsli": "photo_1_2026-12-15_21-09-55.jpg",
+          "ukuran": 168435
+        },
+        {
+          "filename": "9e221a39-511e-44cf-b387-5445ae3a0a04.jpg",
+          "url": "foto/9e221a39-511e-44cf-b387-5445ae3a0a04.jpg",
+          "namaAsli": "photo_2_2026-12-15_21-09-55.jpg",
+          "ukuran": 183941
+        },
+        {
+          "filename": "2b3a3a36-58a9-4822-b275-9fd2ce83447b.jpg",
+          "url": "foto/2b3a3a36-58a9-4822-b275-9fd2ce83447b.jpg",
+          "namaAsli": "photo_3_2026-12-15_21-09-55.jpg",
+          "ukuran": 181855
+        },
+        {
+          "filename": "d718a81e-a403-43d2-a859-95e737948d9a.jpg",
+          "url": "foto/d718a81e-a403-43d2-a859-95e737948d9a.jpg",
+          "namaAsli": "photo_4_2026-12-15_21-09-55.jpg",
+          "ukuran": 158992
+        },
+        {
+          "filename": "c6544f4b-c126-4bf5-98e0-a9b7ad8cfdf4.jpg",
+          "url": "foto/c6544f4b-c126-4bf5-98e0-a9b7ad8cfdf4.jpg",
+          "namaAsli": "photo_5_2026-12-15_21-09-55.jpg",
+          "ukuran": 179995
+        }
+      ],
+      "dibuatPada": "2026-12-15T21:19:30"
     }
   ]
 }
