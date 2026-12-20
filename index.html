@@ -6,23 +6,69 @@
 <meta name="description" content="Mode pantau kegiatan Kader Pelestarian Lingkungan Kecamatan Gadingrejo, Kota Pasuruan.">
 <title>KADERLING Kecamatan Gadingrejo — Mode Pantau</title>
 <style>
-:root{--blue:#0078D4;--blue2:#005A9E;--light:#e8f3fc;--bg:#f3f7fb;--text:#243447;--muted:#66788a;--border:#d5e3f0}
-*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;background:var(--bg);color:var(--text)}
-header{background:linear-gradient(120deg,var(--blue2),var(--blue));color:#fff;padding:25px 5%}
-.header-inner,main{max-width:1200px;margin:auto}header h1{margin:0 0 7px;font-size:25px}header p{margin:3px 0;opacity:.93;font-size:14px}
-main{padding:24px 18px 42px}.intro,.panel{background:#deedfa;border:1px solid #b8d5ee;border-radius:12px;padding:20px;margin-bottom:20px;box-shadow:0 2px 7px #183b260a}
-.stats{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:15px}.stat{background:#fff;border:1px solid var(--border);border-radius:10px;padding:12px 16px;min-width:150px}.stat b{display:block;font-size:24px;color:var(--blue);margin-top:4px}
-h2{font-size:18px;margin:0 0 15px}.filters{display:grid;grid-template-columns:2fr 1fr;gap:10px;margin-bottom:15px}
-input{width:100%;padding:11px 12px;border:1px solid #ccd9d0;border-radius:7px;font-size:14px;background:#fff;color:var(--text)}
-.table-wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:720px;font-size:13px;background:#fff}th,td{border-bottom:1px solid var(--border);padding:12px 10px;text-align:left;vertical-align:top}th{background:#eaf3fb;color:#24527a}
-.badge{display:inline-block;padding:4px 8px;border-radius:20px;background:var(--light);color:var(--blue);font-size:11px;white-space:nowrap}
-.actions{display:flex;gap:7px;flex-wrap:wrap}button{border:0;border-radius:7px;padding:8px 11px;cursor:pointer;font-size:12px;font-weight:bold;background:var(--blue);color:#fff}
-button:hover{background:var(--blue2)}.empty{text-align:center;color:var(--muted);padding:25px}.status{font-size:13px;color:var(--muted);margin-top:12px}
-.details{margin-top:20px;display:grid;gap:14px}.activity{background:#fff;border:1px solid var(--border);border-radius:10px;padding:16px}.activity h3{margin:0 0 8px;font-size:16px}.meta{color:var(--muted);font-size:13px;margin-bottom:10px}.description{white-space:pre-wrap;line-height:1.5;font-size:14px}.gallery{display:flex;flex-wrap:wrap;gap:9px;margin-top:12px}.gallery img{width:145px;height:110px;object-fit:cover;border-radius:7px;border:1px solid var(--border);cursor:pointer}.gallery img:hover{outline:2px solid var(--blue)}
+
+:root{
+ --blue:#3185c5;--blue2:#246b9e;--light:#294967;
+ --bg:#172331;--text:#e5edf5;--muted:#a4b6c8;
+ --border:#3b5268;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:var(--bg);color:var(--text)}
+header{background:linear-gradient(120deg,#102d49,#174e78);color:#f5f9ff;padding:25px 5%;box-shadow:0 3px 14px #0005}
+.header-inner,main{max-width:1200px;margin:auto}
+header h1{margin:0 0 7px;font-size:25px}
+header p{margin:3px 0;opacity:.93;font-size:14px}
+main{padding:24px 18px 42px}
+.intro,.panel{background:#223447;border:1px solid #3c5871;border-radius:12px;padding:20px;margin-bottom:20px;box-shadow:0 3px 12px #0003}
+.stats{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:15px}
+.stat{background:#192b3b;border:1px solid var(--border);border-radius:10px;padding:12px 16px;min-width:150px}
+.stat b{display:block;font-size:24px;color:#78b9ed;margin-top:4px}
+h2{font-size:18px;margin:0 0 15px}
+.filters{display:grid;grid-template-columns:2fr 1fr;gap:10px;margin-bottom:15px}
+input{width:100%;padding:11px 12px;border:1px solid #405a72;border-radius:7px;font-size:14px;background:#192b3b;color:var(--text);color-scheme:dark}
+input::placeholder{color:#91a5b8}
+input:focus{outline:2px solid #397fb2;border-color:#69afe0}
+.table-wrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:720px;font-size:13px;background:#223447}
+th,td{border-bottom:1px solid var(--border);padding:12px 10px;text-align:left;vertical-align:top}
+th{background:#29445d;color:#c9e4f8}
+.badge{display:inline-block;padding:4px 8px;border-radius:20px;background:#294967;color:#a9d7fa;font-size:11px;white-space:nowrap}
+.actions{display:flex;gap:7px;flex-wrap:wrap}
+button{border:0;border-radius:7px;padding:8px 11px;cursor:pointer;font-size:12px;font-weight:bold;background:var(--blue);color:#fff}
+button:hover{background:#3596d4}
+.empty{text-align:center;color:var(--muted);padding:25px}
+.status{font-size:13px;color:var(--muted);margin-top:12px}
+.details{margin-top:20px;display:grid;gap:14px}
+.activity{background:#223447;border:1px solid var(--border);border-radius:10px;padding:16px}
+.activity h3{margin:0 0 8px;font-size:16px}
+.meta{color:var(--muted);font-size:13px;margin-bottom:10px}
+.description{white-space:pre-wrap;line-height:1.5;font-size:14px}
+.gallery{display:flex;flex-wrap:wrap;gap:9px;margin-top:12px}
+.gallery img{width:145px;height:110px;object-fit:cover;border-radius:7px;border:1px solid var(--border);cursor:pointer}
+.gallery img:hover{outline:2px solid var(--blue)}
 footer{text-align:center;padding:20px;color:var(--muted);font-size:12px}
-#lightbox{display:none;position:fixed;inset:0;background:#000d;z-index:10;align-items:center;justify-content:center;padding:20px}#lightbox img{max-width:95vw;max-height:90vh;object-fit:contain}#lightbox button{position:absolute;top:15px;right:15px;font-size:18px}
-@media(max-width:700px){header h1{font-size:21px}.filters{grid-template-columns:1fr}.intro,.panel{padding:15px}.gallery img{width:calc(50% - 5px);height:120px}}
-@media print{header{background:#fff!important;color:#000!important;border-bottom:2px solid #333}body{background:#fff}.intro,.filters,.actions,footer{display:none!important}main{padding:0}.panel,.activity{background:#fff;border:0;box-shadow:none}.gallery img{width:125px;height:95px;break-inside:avoid}table{min-width:0}button{display:none}}
+#lightbox{display:none;position:fixed;inset:0;background:#000d;z-index:10;align-items:center;justify-content:center;padding:20px}
+#lightbox img{max-width:95vw;max-height:90vh;object-fit:contain}
+#lightbox button{position:absolute;top:15px;right:15px;font-size:18px}
+@media(max-width:700px){
+ header h1{font-size:21px}
+ .filters{grid-template-columns:1fr}
+ .intro,.panel{padding:15px}
+ .gallery img{width:calc(50% - 5px);height:120px}
+}
+@media print{
+ header{background:#fff!important;color:#000!important;border-bottom:2px solid #333}
+ body{background:#fff;color:#000}
+ .intro,.filters,.actions,footer{display:none!important}
+ main{padding:0}
+ .panel,.activity{background:#fff;color:#000;border:0;box-shadow:none}
+ .gallery img{width:125px;height:95px;break-inside:avoid}
+ table{min-width:0;background:#fff}
+ th,td{color:#000}
+ th{background:#eee}
+ button{display:none}
+}
+
 </style>
 </head>
 <body>
