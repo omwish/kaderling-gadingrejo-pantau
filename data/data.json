@@ -223,7 +223,7 @@
           "ukuran": 300103
         }
       ],
-      "diubahPada": "2026-12-09T19:36:40"
+      "diubahPada": "2026-12-18T21:01:27"
     },
     {
       "kelurahan": "Karangketug",
@@ -428,6 +428,36 @@
         }
       ],
       "diubahPada": "2026-12-15T21:42:42"
+    },
+    {
+      "kelurahan": "Karangketug",
+      "tanggal": "2026-12-19",
+      "nama_kegiatan": "Rapat Koordinasi Kaderling Gadingrejo 2027",
+      "lokasi": "Mangrove, Tamba'an",
+      "uraian": "1. Penentuan nama2 koordinator bidang\nStruktur Organisasi Kader Lingkungan Kecamatan Gadingrejo tahun 2027.\nSusunan Keanggotaan:\nKetua                     : Wisnu Hardono\nWakil ketua           : Subur Hermanto\nSekretaris              : Alimah Kasiati\nWakil Sekretaris   : Dwi Ike Ardimasi\nBendahara            : Titik Aspuriyani\nWakil Bendahara : Siti Suharti\n\nKoordinator:\nBidang Kelembagaan dan Partisipasi Masyarakat:\n1. Pak Hanafi\n2. Bu Sumarni\n\nBidang Pengelolaan Lingkungan Hidup:\n1. Pak Achirudin\n2. Pak Juniwantoro\n\nBidang Pengelolaan Sumber Daya Alam (SDA):\n1. Pak Muriyoko\n2. Pak Imron\n\n2. Transparansi dan ketertiban dalam iuran bulanan kader yang telah disepakati bersama. Diantaranyai iuran wajib Rp 10.000/orang/bulan.Akan diberikan subsidi 1 kali sebesar Rp 200.000 per kegiatan kerja bakti di wilayah masing2 Kelurahan. \n\n3. Menggiatkan tertib kegiatan, tertib administrasi dan tertib dokumentasi.\n\n4. Rencana kegiatan sekunder Kaderling Gadingrejo disamping kegiatan primer yaitu kelolosan tingkat Kelurahan ke jenjang berikutnya dalam BERSERI yang diadakan tiap tahun.",
+      "id": "de859f22-f6e7-45d3-b076-778d888d1d5d",
+      "dibuatPada": "2026-12-20T17:21:21",
+      "fotos": [
+        {
+          "filename": "c4f00a6c-0875-4226-abc5-d1e751a20cce.jpg",
+          "url": "foto/c4f00a6c-0875-4226-abc5-d1e751a20cce.jpg",
+          "namaAsli": "photo_3_2026-12-19_19-54-25.jpg",
+          "ukuran": 222070
+        },
+        {
+          "filename": "d6cc3a73-1df3-48c0-9be1-62b230417f11.jpg",
+          "url": "foto/d6cc3a73-1df3-48c0-9be1-62b230417f11.jpg",
+          "namaAsli": "photo_2_2026-12-19_19-54-25.jpg",
+          "ukuran": 243586
+        },
+        {
+          "filename": "36684cfd-f0b2-4ee9-b1ee-2f8f97ed336e.jpg",
+          "url": "foto/36684cfd-f0b2-4ee9-b1ee-2f8f97ed336e.jpg",
+          "namaAsli": "photo_1_2026-12-19_19-54-25.jpg",
+          "ukuran": 241131
+        }
+      ],
+      "diubahPada": "2026-12-20T17:23:32"
     }
   ]
 }
